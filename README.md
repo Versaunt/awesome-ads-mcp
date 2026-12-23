@@ -250,6 +250,7 @@ Servers, plugins and command line tools published by the ad platforms. Official 
 - [Foreplay MCP](https://www.foreplay.co/mcp): Ad library search, swipe files and tracked competitor brands. `official` `read/write` `hosted` `paid`
 - [HeyGen MCP](https://developers.heygen.com/docs/mcp/overview): Generates avatar videos; usage draws on your HeyGen credits. `official` `read/write` `hosted` `paid`
 - [Higgsfield MCP](https://higgsfield.ai/mcp): Image and video generation from AI chat. `official` `read/write` `hosted` `paid`
+- [MartLLM](https://martllm.com/docs/mcp): Reads a product page into structured JSON, then renders packshots and ad video across 340+ models. `official` `read/write` `hosted` `paid`
 - [Photoroom MCP server](https://www.photoroom.com/mcp): Edits product photos into listing images and new scenes. `official` `read/write` `hosted` `paid`
 - [Replicate MCP server](https://replicate.com/docs/reference/mcp): Runs image, video and other models on Replicate. `official` `read/write` `hosted` `paid`
 - [Runway MCP](https://runway.com/mcp): Generates images and video using your Runway credits. `official` `read/write` `hosted` `paid`
