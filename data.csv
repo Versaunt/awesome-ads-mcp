@@ -131,6 +131,7 @@ Creative tools with a server,,Figma MCP server,https://developers.figma.com/docs
 Creative tools with a server,,Foreplay MCP,https://www.foreplay.co/mcp,"Ad library search, swipe files and tracked competitor brands.",read/write,,hosted,paid,,yes,,2026-12-22
 Creative tools with a server,,HeyGen MCP,https://developers.heygen.com/docs/mcp/overview,Generates avatar videos; usage draws on your HeyGen credits.,read/write,,hosted,paid,,yes,,2026-12-22
 Creative tools with a server,,Higgsfield MCP,https://higgsfield.ai/mcp,Image and video generation from AI chat.,read/write,,hosted,paid,,yes,https://mcp.higgsfield.ai/mcp,2026-12-22
+Creative tools with a server,,MartLLM,https://martllm.com/docs/mcp,"Reads a product page into structured JSON, then renders packshots and ad video across 340+ models.",read/write,,hosted,paid,,yes,https://martllm.com/mcp,2026-12-22
 Creative tools with a server,,Photoroom MCP server,https://www.photoroom.com/mcp,Edits product photos into listing images and new scenes.,read/write,,hosted,paid,,yes,,2026-12-22
 Creative tools with a server,,Replicate MCP server,https://replicate.com/docs/reference/mcp,"Runs image, video and other models on Replicate.",read/write,,hosted,paid,,yes,,2026-12-22
 Creative tools with a server,,Runway MCP,https://runway.com/mcp,Generates images and video using your Runway credits.,read/write,,hosted,paid,,yes,,2026-12-22
